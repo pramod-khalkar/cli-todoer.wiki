@@ -6,3 +6,8 @@ Features supported as of now
 * update
 * delete
 * list
+
+Todo Task
+
+- Need to add  code formatter during build
+- Review code 
