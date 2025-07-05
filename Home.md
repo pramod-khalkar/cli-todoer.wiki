@@ -3,8 +3,8 @@ Welcome to the cli-todoer wiki!
 ### Features supported as of now
 
 ```
-todo add “notes to be added”
-todo add “notes to be added” —sec 1
+todo add “My first todo note in default section”
+todo add “My first todo note in section 1” —sec 1 
 todo list
 todo list —note
 todo list —sec 1
@@ -12,8 +12,9 @@ todo list —sec
 todo delete
 todo delete —sec 1
 todo delete —note 1
-todo update —sec 1 “updated section”
-todo update —sec 1 —note 1 “updated notes”
+todo update —sec 1 "I am updating section 1 title“
+todo update —sec 1 —note 1 "I am updating first note of section 1“
+
 ```
 
 
