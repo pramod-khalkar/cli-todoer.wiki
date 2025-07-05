@@ -62,3 +62,4 @@ section | note | text | priority
 
 - Need to add code formatter during build
 - Review code 
+- handle errors in log files
