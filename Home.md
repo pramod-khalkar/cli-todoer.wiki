@@ -40,7 +40,7 @@ section | note | text | priority
   "note": [
     {
       "id": "1",
-      "sec_id": "1",
+      "section_id": "1",
       "txt": "Sample note",
       "priority": 1
     }
@@ -55,6 +55,7 @@ section | note | text | priority
 - Persistent local file storage (single file)
 - Gradle build tool
 - `Google java format` for code formatting 
+- [lombok](https://projectlombok.org/setup/gradle) for boilerplate code
 
 
 ### Todo Task
