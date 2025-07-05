@@ -19,7 +19,7 @@ todo update —sec 1 —note 1 “updated notes”
 
 ### Approach to be implemented
 
-section | note | text | Priority
+section | note | text | priority
 -- | -- | -- | --
 1 | 1 | A | 10
 1 | 2 | B | 9
