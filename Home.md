@@ -33,14 +33,14 @@ section | note | text | priority
 {
   "section": [
     {
-      "id": 1,
+      "id": "1",
       "title": "Sample section"
     }
   ],
   "note": [
     {
-      "id": 1,
-      "sec_id": 1,
+      "id": "1",
+      "sec_id": "1",
       "txt": "Sample note",
       "priority": 1
     }
