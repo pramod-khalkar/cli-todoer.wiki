@@ -4,16 +4,16 @@ Welcome to the cli-todoer wiki!
 
 ```
 todo add “My first todo note in default section”
-todo add “My first todo note in section 1” —sec 1 
+todo add “My first todo note in section 1” —section 1 
 todo list
 todo list —note
-todo list —sec 1
-todo list —sec
+todo list —section 1
+todo list —section
 todo delete
-todo delete —sec 1
+todo delete —section 1
 todo delete —note 1
-todo update —sec 1 "I am updating section 1 title“
-todo update —sec 1 —note 1 "I am updating first note of section 1“
+todo update —section 1 "I am updating section 1 title“
+todo update —section 1 —note 1 "I am updating first note of section 1“
 
 ```
 
@@ -31,18 +31,70 @@ section | note | text | priority
 
 ```
 {
-  "section": [
+  "sections": [
     {
-      "id": "1",
-      "title": "Sample section"
-    }
-  ],
-  "note": [
+      "name": "Testing",
+      "notes": [
+        {
+          "index": 1,
+          "text": "something in another",
+          "priority": 0,
+          "createdAt": 1751791580.375059000,
+          "modifiedAt": 1751791580.375065000
+        },
+        {
+          "index": 2,
+          "text": "something in another455",
+          "priority": 0,
+          "createdAt": 1751791612.410056000,
+          "modifiedAt": 1751791612.410061000
+        }
+      ]
+    },
     {
-      "id": "1",
-      "section_id": "1",
-      "txt": "Sample note",
-      "priority": 1
+      "name": "ftest",
+      "notes": [
+        {
+          "index": 1,
+          "text": "my first note in section ftest",
+          "priority": 0,
+          "createdAt": 1751794842.395069000,
+          "modifiedAt": 1751794842.395075000
+        },
+        {
+          "index": 2,
+          "text": "ftest 2 replaced and updated",
+          "priority": 0,
+          "createdAt": 1751794867.099520000,
+          "modifiedAt": 1751795149.973011000
+        },
+        {
+          "index": 3,
+          "text": "my 3 note in section ftest",
+          "priority": 0,
+          "createdAt": 1751794881.000347000,
+          "modifiedAt": 1751794881.000352000
+        }
+      ]
+    },
+    {
+      "name": "global",
+      "notes": [
+        {
+          "index": 1,
+          "text": "global 1 note",
+          "priority": 0,
+          "createdAt": 1751795030.708736000,
+          "modifiedAt": 1751795030.708741000
+        },
+        {
+          "index": 2,
+          "text": "global 2 replaced and updated",
+          "priority": 0,
+          "createdAt": 1751795035.539053000,
+          "modifiedAt": 1751795548.945055000
+        }
+      ]
     }
   ]
 }
