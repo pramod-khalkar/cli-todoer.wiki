@@ -15,6 +15,8 @@ todo delete —note 1
 todo update —section 1 "I am updating section 1 title“
 todo update —section 1 —note 1 "I am updating first note of section 1“
 
+Note: Here you can use full name "--section , --note OR -s , -n 
+
 ```
 
 
